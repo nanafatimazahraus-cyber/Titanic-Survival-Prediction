@@ -2,6 +2,6 @@ flask
 gunicorn
 pandas
 scikit-learn
-Jinja
+Jinja2
 MarkupSafe
-itsdangerous
+numpy
