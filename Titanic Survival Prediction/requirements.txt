@@ -3,5 +3,5 @@ gunicorn
 pandas
 scikit-learn
 Jinja2
-MarkupSafe
+joblib
 numpy
