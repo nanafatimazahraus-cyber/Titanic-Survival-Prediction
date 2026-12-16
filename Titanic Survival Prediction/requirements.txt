@@ -1,4 +1,7 @@
-Flask
+flask
 gunicorn
 pandas
 scikit-learn
+Jinja
+MarkupSafe
+itsdangerous
